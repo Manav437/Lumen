@@ -4,6 +4,7 @@ import {
     TableProperties as TableIcon,
     Maximize2,
     MousePointerClick,
+    Form,
 } from "lucide-react";
 import Image from "next/image";
 
@@ -33,6 +34,12 @@ export default function Home() {
             icon: <MousePointerClick size={18} />,
             desc: "Intersection Observer pagination",
         },
+        {
+            name: "Multi-Step Form",
+            href: "/multi-step-form",
+            icon: <Form size={18} />,
+            desc: "Sequential state management with progress tracking",
+        },
     ];
 
     return (
@@ -40,7 +47,6 @@ export default function Home() {
             <div className="w-full max-w-md">
                 <header className="mb-10 pl-2">
                     <div className="flex items-center gap-4">
-                        {/* Logo with a subtle glow for the 'Lumen' feel */}
                         <div className="relative group">
                             <div className="absolute -inset-1 bg-zinc-500 rounded-full blur opacity-25 group-hover:opacity-40 transition duration-300"></div>
                             <Image

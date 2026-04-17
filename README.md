@@ -10,6 +10,8 @@ A Next.js + TypeScript playground for practising high-performance UI patterns. E
 | Table | `/table` | Sorted and memoized data grid |
 | Modal | `/modal` | Accessible portal-based dialogs |
 | Infinite Scroll | `/infinite-scroll` | Pagination via Intersection Observer |
+| Multi-Step Form | `/multi-step-form` | Sequential state management with progress tracking |
+
 
 ## Shared Utility — `ClientPortal`
 
